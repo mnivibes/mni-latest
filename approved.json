@@ -1,9 +1,9 @@
 {
  "format": 1,
- "about": "MNI 1 Plus approved firmware (D-285), newest first; written by approved_pointer.py v1.1.0 from the approved/suit-* tags",
+ "about": "MNI 1 Plus approved firmware (D-285), newest first; written by approved_pointer.py v1.2.0 from the approved/suit-* and approved/tx-* tags",
  "latest": {
   "suit": "3.1.1",
-  "tx": "3.2.0",
+  "tx": "3.5.0",
   "tag": "approved/suit-3.1.1",
   "commit": "ce9fcf2070ecf33a89cee4147dcb56053f705cf2",
   "short": "ce9fcf2",
@@ -19,10 +19,12 @@
    "tx": {
     "name": "mni-tx-ota.bin",
     "bytes": 92160,
-    "sha256": "4068e4b8b411142e8695beb06361760c1b1c63049cff6708480f3cef4444a403",
-    "url": "https://github.com/mnivibes/mni-latest/releases/download/suit-3.1.1/mni-tx-ota.bin"
+    "sha256": "39549a83657f8615355ffd178216be7ad759b5cb5d5ed7628e9e6f915bb11491",
+    "url": "https://github.com/mnivibes/mni-latest/releases/download/tx-3.5.0/mni-tx-ota.bin"
    }
-  }
+  },
+  "tx_tag": "approved/tx-3.5.0",
+  "tx_commit": "551b529e3e553e38925f84107b368d953f750edc"
  },
  "approved": [
   {
@@ -128,7 +130,39 @@
   "0x1ABE": "2.4.2",
   "0x3607": "2.5.0",
   "0x2755": "3.1.0",
+  "0xD770": "3.1.1",
   "0x9159": "3.2.0",
-  "0xD770": "3.1.1"
- }
+  "0x0A5A": "3.3.0",
+  "0x8B87": "3.3.1",
+  "0x961F": "3.3.1",
+  "0xD653": "4.0.0",
+  "0x84AD": "4.0.1",
+  "0x96EB": "4.0.2",
+  "0xD031": "4.1.0",
+  "0x40AA": "4.2.0",
+  "0x3B0E": "4.2.0",
+  "0xEE60": "4.2.1",
+  "0x1F69": "4.2.2",
+  "0xC84B": "4.2.3",
+  "0xD0BC": "4.3.0",
+  "0xE9C4": "4.4.0",
+  "0xAF7B": "4.4.1"
+ },
+ "tx_approved": [
+  {
+   "tx": "3.5.0",
+   "tag": "approved/tx-3.5.0",
+   "commit": "551b529e3e553e38925f84107b368d953f750edc",
+   "short": "551b529",
+   "date": "2026-11-29",
+   "files": {
+    "tx": {
+     "name": "mni-tx-ota.bin",
+     "bytes": 92160,
+     "sha256": "39549a83657f8615355ffd178216be7ad759b5cb5d5ed7628e9e6f915bb11491",
+     "url": "https://github.com/mnivibes/mni-latest/releases/download/tx-3.5.0/mni-tx-ota.bin"
+    }
+   }
+  }
+ ]
 }
