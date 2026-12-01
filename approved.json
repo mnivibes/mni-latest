@@ -2,31 +2,52 @@
  "format": 1,
  "about": "MNI 1 Plus approved firmware (D-285), newest first; written by approved_pointer.py v1.2.0 from the approved/suit-* and approved/tx-* tags",
  "latest": {
-  "suit": "3.1.1",
+  "suit": "4.4.1",
   "tx": "3.5.0",
-  "tag": "approved/suit-3.1.1",
-  "commit": "ce9fcf2070ecf33a89cee4147dcb56053f705cf2",
-  "short": "ce9fcf2",
-  "date": "2026-11-03",
+  "tag": "approved/suit-4.4.1",
+  "commit": "fbdf5fdc6555466ef0fab7ded4c32dac618b3d2d",
+  "short": "fbdf5fd",
+  "date": "2026-11-30",
   "files": {
    "suit": {
     "name": "mni-suit-app-ota.bin",
     "bytes": 92160,
-    "sha256": "85613eb026b3aa488a500cf97e41288f5d3a5e255053876e60ccdd743237eff8",
-    "url": "https://github.com/mnivibes/mni-latest/releases/download/suit-3.1.1/mni-suit-app-ota.bin",
-    "image": "0xD770"
+    "sha256": "848a41803ae34bff6ac14bc6edfd3bba56740b1255961403602e72ae804d21e8",
+    "url": "https://github.com/mnivibes/mni-latest/releases/download/suit-4.4.1/mni-suit-app-ota.bin",
+    "image": "0xAF7B"
    },
    "tx": {
     "name": "mni-tx-ota.bin",
     "bytes": 92160,
     "sha256": "39549a83657f8615355ffd178216be7ad759b5cb5d5ed7628e9e6f915bb11491",
-    "url": "https://github.com/mnivibes/mni-latest/releases/download/tx-3.5.0/mni-tx-ota.bin"
+    "url": "https://github.com/mnivibes/mni-latest/releases/download/suit-4.4.1/mni-tx-ota.bin"
    }
-  },
-  "tx_tag": "approved/tx-3.5.0",
-  "tx_commit": "551b529e3e553e38925f84107b368d953f750edc"
+  }
  },
  "approved": [
+  {
+   "suit": "4.4.1",
+   "tx": "3.5.0",
+   "tag": "approved/suit-4.4.1",
+   "commit": "fbdf5fdc6555466ef0fab7ded4c32dac618b3d2d",
+   "short": "fbdf5fd",
+   "date": "2026-11-30",
+   "files": {
+    "suit": {
+     "name": "mni-suit-app-ota.bin",
+     "bytes": 92160,
+     "sha256": "848a41803ae34bff6ac14bc6edfd3bba56740b1255961403602e72ae804d21e8",
+     "url": "https://github.com/mnivibes/mni-latest/releases/download/suit-4.4.1/mni-suit-app-ota.bin",
+     "image": "0xAF7B"
+    },
+    "tx": {
+     "name": "mni-tx-ota.bin",
+     "bytes": 92160,
+     "sha256": "39549a83657f8615355ffd178216be7ad759b5cb5d5ed7628e9e6f915bb11491",
+     "url": "https://github.com/mnivibes/mni-latest/releases/download/suit-4.4.1/mni-tx-ota.bin"
+    }
+   }
+  },
   {
    "suit": "3.1.1",
    "tx": "3.2.0",
